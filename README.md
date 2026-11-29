@@ -1,4 +1,4 @@
-# Signal Daily
+# Signal Daily (vibe coded)
 
 A quiet, fast news reader for **AI, cybersecurity, gadgets, software, tweaks and gaming**.
 It's a static site: plain HTML, CSS and JavaScript with no build step and no dependencies.
@@ -13,31 +13,6 @@ It's a static site: plain HTML, CSS and JavaScript with no build step and no dep
 - Add or turn off your own RSS/Atom sources
 - Keyboard shortcuts: `j`/`k` move, `o` read, `v` original, `s` save, `/` search, `,` settings
 - Everything is stored in your browser's `localStorage`; there is no server and no tracking
-
-## Run locally
-
-Open `index.html` in a browser, or serve the folder:
-
-```sh
-python3 -m http.server 8000
-# then visit http://localhost:8000
-```
-
-## Deploy on GitHub Pages
-
-1. Push this repository to GitHub.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-4. Your site will be live at `https://<your-username>.github.io/<repo-name>/` after a minute or two.
-
-## Project structure
-
-```
-index.html        Page markup and Content Security Policy
-css/styles.css    Styles and light/dark design tokens
-js/theme-boot.js  Applies saved theme before first paint
-js/app.js         Feed loading, rendering, reader, settings
-```
 
 ## How it works
 
